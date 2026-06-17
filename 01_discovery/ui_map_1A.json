@@ -1,0 +1,1642 @@
+{
+  "global_header.link.about_us": [
+    "role=link[name=\"About Us\"]",
+    "//*[@id=\"menu-item-8473\"]/a[1]"
+  ],
+  "global_header.link.services": [
+    "role=link[name=\"Services\"]",
+    "//*[@id=\"menu-item-8518\"]/a[1]"
+  ],
+  "global_header.link.ai_transformation_programs": [
+    "role=link[name=\"AI Transformation Programs\"]",
+    "//*[@id=\"menu-item-12107\"]/a[1]"
+  ],
+  "global_header.link.ai_coaches_mentors": [
+    "role=link[name=\"AI Coaches & Mentors\"]",
+    "//*[@id=\"menu-item-12106\"]/a[1]"
+  ],
+  "global_header.link.specialized_ai_transformation_teams": [
+    "role=link[name=\"Specialized AI Transformation Teams\"]",
+    "//*[@id=\"menu-item-12105\"]/a[1]"
+  ],
+  "global_header.link.ai_readiness_assessments": [
+    "role=link[name=\"AI Readiness Assessments\"]",
+    "//*[@id=\"menu-item-12104\"]/a[1]"
+  ],
+  "global_header.link.aiaugmented_product_modernization": [
+    "role=link[name=\"AI-Augmented Product Modernization\"]",
+    "//*[@id=\"menu-item-12103\"]/a[1]"
+  ],
+  "global_header.link.devops_solutions": [
+    "role=link[name=\"DevOps Solutions\"]",
+    "//*[@id=\"menu-item-8518\"]/div[1]/div[2]/div[1]/a[1]"
+  ],
+  "global_header.link.devops_automation_services": [
+    "role=link[name=\"DevOps Automation Services\"]",
+    "//*[@id=\"menu-item-9994\"]/a[1]"
+  ],
+  "global_header.link.devsecops_consulting_services": [
+    "role=link[name=\"DevSecOps Consulting Services\"]",
+    "//*[@id=\"menu-item-9993\"]/a[1]"
+  ],
+  "global_header.link.kubernetes_and_containerization": [
+    "role=link[name=\"Kubernetes and Containerization\"]",
+    "//*[@id=\"menu-item-9992\"]/a[1]"
+  ],
+  "global_header.link.cicd_automation": [
+    "role=link[name=\"CI/CD Automation\"]",
+    "//*[@id=\"menu-item-9990\"]/a[1]"
+  ],
+  "global_header.link.quality_assurance": [
+    "role=link[name=\"Quality Assurance\"]",
+    "//*[@id=\"menu-item-8518\"]/div[1]/div[3]/div[1]/a[1]"
+  ],
+  "global_header.link.performance_testing": [
+    "role=link[name=\"Performance Testing\"]",
+    "//*[@id=\"menu-item-9844\"]/a[1]"
+  ],
+  "global_header.link.accessibility_testing": [
+    "role=link[name=\"Accessibility Testing\"]",
+    "//*[@id=\"menu-item-9310\"]/a[1]"
+  ],
+  "global_header.link.usability_testing": [
+    "role=link[name=\"Usability Testing\"]",
+    "//*[@id=\"menu-item-10206\"]/a[1]"
+  ],
+  "global_header.link.automation_testing": [
+    "role=link[name=\"Automation Testing\"]",
+    "//*[@id=\"menu-item-10204\"]/a[1]"
+  ],
+  "global_header.link.security_testing": [
+    "role=link[name=\"Security Testing\"]",
+    "//*[@id=\"menu-item-10301\"]/a[1]"
+  ],
+  "global_header.link.mobile_testing": [
+    "role=link[name=\"Mobile Testing\"]",
+    "//*[@id=\"menu-item-9307\"]/a[1]"
+  ],
+  "global_header.link.functional_testing": [
+    "role=link[name=\"Functional Testing\"]",
+    "//*[@id=\"menu-item-9843\"]/a[1]"
+  ],
+  "global_header.link.internationalization": [
+    "role=link[name=\"Internationalization\"]",
+    "//*[@id=\"menu-item-10207\"]/a[1]"
+  ],
+  "global_header.link.software_development": [
+    "role=link[name=\"Software Development\"]",
+    "//*[@id=\"menu-item-8518\"]/div[1]/div[4]/div[1]/a[1]"
+  ],
+  "global_header.link.cloud_architecture_and_design": [
+    "role=link[name=\"Cloud Architecture and Design\"]",
+    "//*[@id=\"menu-item-9991\"]/a[1]"
+  ],
+  "global_header.link.cloud_security_services": [
+    "role=link[name=\"Cloud Security Services\"]",
+    "//*[@id=\"menu-item-10938\"]/a[1]"
+  ],
+  "global_header.link.cloud_migration_services": [
+    "role=link[name=\"Cloud Migration Services\"]",
+    "//*[@id=\"menu-item-10935\"]/a[1]"
+  ],
+  "global_header.link.mobile_app_development": [
+    "role=link[name=\"Mobile App Development\"]",
+    "//*[@id=\"menu-item-10253\"]/a[1]"
+  ],
+  "global_header.link.web_development": [
+    "role=link[name=\"Web Development\"]",
+    "//*[@id=\"menu-item-10555\"]/a[1]"
+  ],
+  "global_header.link.ott_platform_development": [
+    "role=link[name=\"OTT Platform Development\"]",
+    "//*[@id=\"menu-item-10265\"]/a[1]"
+  ],
+  "global_header.link.accessibility_remediation": [
+    "role=link[name=\"Accessibility Remediation\"]",
+    "//*[@id=\"menu-item-10577\"]/a[1]"
+  ],
+  "global_header.link.enterprise_application_development": [
+    "role=link[name=\"Enterprise Application Development\"]",
+    "//*[@id=\"menu-item-8955\"]/a[1]"
+  ],
+  "global_header.link.data_engineering_services": [
+    "role=link[name=\"Data Engineering Services\"]",
+    "//*[@id=\"menu-item-10224\"]/a[1]"
+  ],
+  "global_header.link.industries": [
+    "role=link[name=\"Industries\"]",
+    "//*[@id=\"menu-item-8640\"]/a[1]"
+  ],
+  "global_header.link.knowledge_center": [
+    "role=link[name=\"Knowledge Center\"]",
+    "//*[@id=\"menu-item-10833\"]/a[1]"
+  ],
+  "global_header.link.get_a_quote": [
+    "role=link[name=\"Get a Quote\"]",
+    "//*[@id=\"menu-item-10904\"]/a[1]"
+  ],
+  "global_header.link.apply_now": [
+    "role=link[name=\"Apply Now\"]",
+    "//*[@id=\"menu-item-9726\"]/a[1]"
+  ],
+  "global_header.link.contact_us": [
+    "role=link[name=\"Contact Us\"]",
+    ".aheto-btn.aheto-btn--primary",
+    "//*[@id=\"masthead\"]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/a[1]"
+  ],
+  "home.link.talk_to_our_expert": [
+    "role=link[name=\"Talk to our expert\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.read_more": [
+    "role=link[name=\"Read more\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.read_more_2": [
+    "role=link[name=\"Read more\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.read_more_3": [
+    "role=link[name=\"Read more\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.read_more_4": [
+    "role=link[name=\"Read more\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.read_more_5": [
+    "role=link[name=\"Read more\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[5]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.schedule_your_consultation": [
+    "role=link[name=\"Schedule Your Consultation\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[2]/section[7]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]"
+  ],
+  "home.link.linkedin": [
+    "role=link[name=\"Linkedin\"]",
+    ".elementor-icon.elementor-social-icon",
+    "/html[1]/body[1]/div[2]/section[11]/div[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.linkedin_2": [
+    "role=link[name=\"Linkedin\"]",
+    ".elementor-icon.elementor-social-icon",
+    "/html[1]/body[1]/div[2]/section[11]/div[1]/div[2]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.linkedin_3": [
+    "role=link[name=\"Linkedin\"]",
+    ".elementor-icon.elementor-social-icon",
+    "/html[1]/body[1]/div[2]/section[11]/div[1]/div[3]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]"
+  ],
+  "home.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/button[1]"
+  ],
+  "home.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+  ],
+  "home.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "home.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/button[2]"
+  ],
+  "global_footer.link.know_more": [
+    "role=link[name=\"Know More\"]",
+    "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/p[1]/a[1]"
+  ],
+  "global_footer.link.cloud_solutions": [
+    "role=link[name=\"Cloud Solutions\"]",
+    "//*[@id=\"menu-item-10396\"]/a[1]"
+  ],
+  "global_footer.link.quality_assurance": [
+    "role=link[name=\"Quality Assurance\"]",
+    "//*[@id=\"menu-item-10461\"]/a[1]"
+  ],
+  "global_footer.link.software_development": [
+    "role=link[name=\"Software Development\"]",
+    "//*[@id=\"menu-item-10454\"]/a[1]"
+  ],
+  "global_footer.link.contact_us": [
+    "role=link[name=\"Contact Us\"]",
+    "//*[@id=\"menu-item-8346\"]/a[1]"
+  ],
+  "global_footer.link.blog": [
+    "role=link[name=\"Blog\"]",
+    "//*[@id=\"menu-item-10824\"]/a[1]"
+  ],
+  "global_footer.link.apply_now": [
+    "role=link[name=\"Apply Now\"]",
+    "//*[@id=\"menu-item-9725\"]/a[1]"
+  ],
+  "global_footer.link.get_a_quote": [
+    "role=link[name=\"Get a Quote\"]",
+    "//*[@id=\"menu-item-8452\"]/a[1]"
+  ],
+  "global_footer.link.privacy_policy": [
+    "role=link[name=\"Privacy Policy\"]",
+    "//*[@id=\"menu-item-9880\"]/a[1]"
+  ],
+  "global_footer.tab.usa_headquarter": [
+    "role=tab[name=\"USA Headquarter\"]",
+    "#elementor-tab-title-2051",
+    "//*[@id=\"elementor-tab-title-2051\"]"
+  ],
+  "global_footer.tab.usa_office": [
+    "role=tab[name=\"USA Office\"]",
+    "#elementor-tab-title-2052",
+    "//*[@id=\"elementor-tab-title-2052\"]"
+  ],
+  "global_footer.tab.noida_office": [
+    "role=tab[name=\"Noida Office\"]",
+    "#elementor-tab-title-2053",
+    "//*[@id=\"elementor-tab-title-2053\"]"
+  ],
+  "global_footer.tab.delhi_office": [
+    "role=tab[name=\"Delhi Office\"]",
+    "#elementor-tab-title-2054",
+    "//*[@id=\"elementor-tab-title-2054\"]"
+  ],
+  "global_footer.tab.canada_office": [
+    "role=tab[name=\"Canada Office\"]",
+    "#elementor-tab-title-2055",
+    "//*[@id=\"elementor-tab-title-2055\"]"
+  ],
+  "global_footer.link.enquiriesrtctekcom": [
+    "role=link[name=\"enquiries@rtctek.com\"]",
+    "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[3]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "global_footer.link.linkedin": [
+    "role=link[name=\"Linkedin\"]",
+    ".elementor-icon.elementor-social-icon",
+    "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[1]/a[1]"
+  ],
+  "global_footer.link.instagram": [
+    "role=link[name=\"Instagram\"]",
+    ".elementor-icon.elementor-social-icon",
+    "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[2]/a[1]"
+  ],
+  "global_footer.link.facebook": [
+    "role=link[name=\"Facebook\"]",
+    ".elementor-icon.elementor-social-icon",
+    "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[3]/a[1]"
+  ],
+  "global_footer.link.twitter": [
+    "role=link[name=\"Twitter\"]",
+    ".elementor-icon.elementor-social-icon.elementor-social-icon-twitter",
+    "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[4]/a[1]"
+  ],
+  "about_us.link.contact_us": [
+    "role=link[name=\"Contact Us\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[9]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "about_us.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/button[1]"
+  ],
+  "about_us.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "about_us.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "about_us.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/button[2]"
+  ],
+  "about_us.link.find_out_more": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[13]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "about_us.link.find_out_more_2": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[13]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "about_us.link.find_out_more_3": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[13]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "about_us.link.speak_to_our_expert": [
+    "role=link[name=\"Speak to our expert!\"]",
+    ".elementor-button.elementor-button-link.elementor-size-md",
+    "/html[1]/body[1]/div[3]/section[14]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "services.link.find_out_more": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[4]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "services.link.find_out_more_2": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[4]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "services.link.find_out_more_3": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[4]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "services.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/button[1]"
+  ],
+  "services.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "services.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "services.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/button[2]"
+  ],
+  "quality_assurance.button.brand_assurance": [
+    "role=button[name=\"Brand Assurance\"]",
+    ".elementor-button.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "quality_assurance.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/button[1]"
+  ],
+  "quality_assurance.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "quality_assurance.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "quality_assurance.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/button[2]"
+  ],
+  "quality_assurance.link.speak_to_our_expert": [
+    "role=link[name=\"Speak to our expert!\"]",
+    ".elementor-button.elementor-button-link.elementor-size-md",
+    "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "devops_solutions.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/button[1]"
+  ],
+  "devops_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "devops_solutions.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "devops_solutions.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/button[2]"
+  ],
+  "devops_solutions.link.speak_to_our_expert": [
+    "role=link[name=\"Speak to our expert!\"]",
+    ".elementor-button.elementor-button-link.elementor-size-md",
+    "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "software_development.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/button[1]"
+  ],
+  "software_development.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "software_development.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "software_development.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/button[2]"
+  ],
+  "software_development.link.speak_to_our_expert": [
+    "role=link[name=\"Speak to our expert!\"]",
+    ".elementor-button.elementor-button-link.elementor-size-md",
+    "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "cloud_solutions.button.previous": [
+    "role=button[name=\"Previous\"]",
+    ".slick-prev.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/button[1]"
+  ],
+  "cloud_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.minesh_upadhyaya": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_2": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": [
+    "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.minesh_upadhyaya_2": [
+    "role=link[name=\"Minesh Upadhyaya\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": [
+    "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_10": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": [
+    "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_11": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": [
+    "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_12": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_3": [
+    "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+  ],
+  "cloud_solutions.link.content_team_13": [
+    "role=link[name=\"Content Team\"]",
+    ".url.fn.n",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+  ],
+  "cloud_solutions.button.next": [
+    "role=button[name=\"Next\"]",
+    ".slick-next.slick-arrow",
+    "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/button[2]"
+  ],
+  "cloud_solutions.link.speak_to_our_expert": [
+    "role=link[name=\"Speak to our expert!\"]",
+    ".elementor-button.elementor-button-link.elementor-size-md",
+    "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "contact_us.textbox.name": [
+    "role=textbox[name=\"Name\"]",
+    "#form-field-name",
+    "//*[@id=\"form-field-name\"]"
+  ],
+  "contact_us.textbox.email": [
+    "role=textbox[name=\"Email\"]",
+    "#form-field-email",
+    "//*[@id=\"form-field-email\"]"
+  ],
+  "contact_us.textbox.message": [
+    "role=textbox[name=\"Message\"]",
+    "#form-field-message",
+    "//*[@id=\"form-field-message\"]"
+  ],
+  "contact_us.button.send": [
+    "role=button[name=\"Send\"]",
+    ".elementor-button.elementor-size-md",
+    "/html[1]/body[1]/div[3]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/div[4]/button[1]"
+  ],
+  "contact_us.tab.us_headquarter": [
+    "role=tab[name=\"US Headquarter\"]",
+    "#elementor-tab-title-4031",
+    "//*[@id=\"elementor-tab-title-4031\"]"
+  ],
+  "contact_us.tab.india_office": [
+    "role=tab[name=\"India Office\"]",
+    "#elementor-tab-title-4032",
+    "//*[@id=\"elementor-tab-title-4032\"]"
+  ],
+  "contact_us.tab.registered_office": [
+    "role=tab[name=\"Registered office\"]",
+    "#elementor-tab-title-4033",
+    "//*[@id=\"elementor-tab-title-4033\"]"
+  ],
+  "contact_us.tab.canada_office": [
+    "role=tab[name=\"Canada Office\"]",
+    "#elementor-tab-title-4034",
+    "//*[@id=\"elementor-tab-title-4034\"]"
+  ],
+  "contact_us.link.infortctekcom": [
+    "role=link[name=\"info@rtctek.com\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "contact_us.link.find_us_on_map": [
+    "role=link[name=\"Find us on map\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "contact_us.link.find_out_more": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "contact_us.link.find_out_more_2": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "contact_us.link.find_out_more_3": [
+    "role=link[name=\"Find Out More\"]",
+    ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+    "/html[1]/body[1]/div[3]/section[5]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "get_a_quote.link.infortctekcom": [
+    "role=link[name=\"info@rtctek.com\"]",
+    ".aheto-contact__link",
+    "/html[1]/body[1]/div[3]/section[1]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+  ],
+  "get_a_quote.link.linkedin": [
+    "role=link[name=\"Linkedin\"]",
+    ".aheto-socials__link",
+    "/html[1]/body[1]/div[3]/section[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/a[1]"
+  ],
+  "get_a_quote.link.instagram": [
+    "role=link[name=\"Instagram\"]",
+    ".aheto-socials__link",
+    "/html[1]/body[1]/div[3]/section[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/a[2]"
+  ],
+  "get_a_quote.textbox.your_name": [
+    "role=textbox[name=\"Your name\"]",
+    "[name=\"text-787\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[1]/input[1]"
+  ],
+  "get_a_quote.textbox.organization_name": [
+    "role=textbox[name=\"Organization name\"]",
+    "[name=\"affiliation\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[2]/input[1]"
+  ],
+  "get_a_quote.textbox.email_address": [
+    "role=textbox[name=\"Email address*\"]",
+    "[name=\"email-693\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[3]/input[1]"
+  ],
+  "get_a_quote.textbox.contact_number": [
+    "role=textbox[name=\"Contact number*\"]",
+    "[name=\"number\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[4]/input[1]"
+  ],
+  "get_a_quote.combobox.performance_engineering_security_engineering_devops_services_cloud_migration_cloud_strategy_and_consulting_infrastructure_security_performance_testing_security_testing_accessibility_testing_usability_testing_automation_testing_mobile_testing_functional_testing_globalization_and_localization_testing_mobile_app_development_web_development_ott_platform_development_accessibility_remediations_development_audits_data_science_and_mining_content_management_salesforce_development_cloud_and_devops": [
+    "role=combobox[name=\"Performance engineering Security engineering DevOps services Cloud migration Cloud strategy and consulting Infrastructure security Performance testing Security testing Accessibility testing Usability testing Automation testing Mobile testing Functional testing Globalization and localization testing Mobile app development Web development OTT platform development Accessibility remediations Development audits Data Science and mining Content management Salesforce development Cloud and DevOps\"]",
+    "[name=\"Select\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[5]/select[1]"
+  ],
+  "get_a_quote.textbox.location": [
+    "role=textbox[name=\"Location\"]",
+    "[name=\"text-339\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[6]/input[1]"
+  ],
+  "get_a_quote.textbox.describe_your_need": [
+    "role=textbox[name=\"Describe your need\"]",
+    "[name=\"textarea-62\"]",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/div[1]/span[1]/textarea[1]"
+  ],
+  "get_a_quote.button.get_a_quote": [
+    "role=button[name=\"Get a quote\"]",
+    ".wpcf7-form-control.wpcf7-submit.has-spinner",
+    "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/div[2]/input[1]"
+  ],
+  "privacy_policy.link.round_the_clock_technologies_innovating_for_digital_success_rtctekcom": [
+    "role=link[name=\"Round The Clock Technologies \u2013 Innovating for Digital Success (rtctek.com)\"]",
+    "/html[1]/body[1]/div[3]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/p[3]/span[1]/a[1]"
+  ],
+  "blogs.link.selfhealing_test_automation_reducing_maintenance_with_ai": [
+    "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance with AI\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.may_1_2026": [
+    "role=link[name=\"May 1, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": [
+    "role=link[name=\"AIOps in Quality Assurance: Automated Monitoring and Faster Root Cause Analysis\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_2": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.may_1_2026_2": [
+    "role=link[name=\"May 1, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_2": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": [
+    "role=link[name=\"Preparing for Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_3": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_29_2026": [
+    "role=link[name=\"April 29, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_3": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": [
+    "role=link[name=\"Building for Everyone: Accessibility Engineering for Global Compliance Frameworks\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_4": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_29_2026_2": [
+    "role=link[name=\"April 29, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_4": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.cloudnative_automation_for_microservices_at_massive_scale": [
+    "role=link[name=\"Cloud-Native Automation for Microservices at Massive Scale\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_5": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_28_2026": [
+    "role=link[name=\"April 28, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_5": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.distributed_query_engines_trino_starburst_dremio_powering_hybrid_cloud_analytics": [
+    "role=link[name=\"Distributed Query Engines (Trino, Starburst, Dremio): Powering Hybrid Cloud Analytics\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_6": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_23_2026": [
+    "role=link[name=\"April 23, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_6": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.crosscloud_data_portability_designing_vendorneutral_pipelines_for_aws_azure_gcp": [
+    "role=link[name=\"Cross-Cloud Data Portability: Designing Vendor-Neutral Pipelines for AWS, Azure & GCP\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_7": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_22_2026": [
+    "role=link[name=\"April 22, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_7": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.advanced_encryption_tokenization_cryptoshredding_for_sensitive_data": [
+    "role=link[name=\"Advanced Encryption, Tokenization & Crypto-Shredding for Sensitive Data\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_8": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_16_2026": [
+    "role=link[name=\"April 16, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_8": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.link.llmdriven_accessibility_audits_the_future_of_automated_ui_compliance": [
+    "role=link[name=\"LLM-Driven Accessibility Audits: The Future of Automated UI Compliance\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+  ],
+  "blogs.link.content_team_9": [
+    "role=link[name=\"Content Team\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+  ],
+  "blogs.link.april_14_2026": [
+    "role=link[name=\"April 14, 2026\"]",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+  ],
+  "blogs.link.read_more_9": [
+    "role=link[name=\"Read More\"]",
+    ".elementor-button.elementor-button-link.elementor-size-sm",
+    "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+  ],
+  "blogs.button.load_more": [
+    "role=button[name=\"Load More\"]",
+    "#load-more-btn",
+    "//*[@id=\"load-more-btn\"]"
+  ]
+}

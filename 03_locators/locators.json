@@ -1,0 +1,3826 @@
+{
+  "global_header.link.about_us": {
+    "type": "link",
+    "label": "About Us",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"About Us\"]",
+      "secondary": "//*[@id=\"menu-item-8473\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.services": {
+    "type": "link",
+    "label": "Services",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Services\"]",
+      "secondary": "//*[@id=\"menu-item-8518\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.ai_transformation_programs": {
+    "type": "link",
+    "label": "AI Transformation Programs",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AI Transformation Programs\"]",
+      "secondary": "//*[@id=\"menu-item-12107\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.ai_coaches_mentors": {
+    "type": "link",
+    "label": "AI Coaches & Mentors",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AI Coaches & Mentors\"]",
+      "secondary": "//*[@id=\"menu-item-12106\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.specialized_ai_transformation_teams": {
+    "type": "link",
+    "label": "Specialized AI Transformation Teams",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Specialized AI Transformation Teams\"]",
+      "secondary": "//*[@id=\"menu-item-12105\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.ai_readiness_assessments": {
+    "type": "link",
+    "label": "AI Readiness Assessments",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AI Readiness Assessments\"]",
+      "secondary": "//*[@id=\"menu-item-12104\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.aiaugmented_product_modernization": {
+    "type": "link",
+    "label": "AI-Augmented Product Modernization",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AI-Augmented Product Modernization\"]",
+      "secondary": "//*[@id=\"menu-item-12103\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.devops_solutions": {
+    "type": "link",
+    "label": "DevOps Solutions",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"DevOps Solutions\"]",
+      "secondary": "//*[@id=\"menu-item-8518\"]/div[1]/div[2]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.devops_automation_services": {
+    "type": "link",
+    "label": "DevOps Automation Services",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"DevOps Automation Services\"]",
+      "secondary": "//*[@id=\"menu-item-9994\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.devsecops_consulting_services": {
+    "type": "link",
+    "label": "DevSecOps Consulting Services",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"DevSecOps Consulting Services\"]",
+      "secondary": "//*[@id=\"menu-item-9993\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.kubernetes_and_containerization": {
+    "type": "link",
+    "label": "Kubernetes and Containerization",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Kubernetes and Containerization\"]",
+      "secondary": "//*[@id=\"menu-item-9992\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.cicd_automation": {
+    "type": "link",
+    "label": "CI/CD Automation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"CI/CD Automation\"]",
+      "secondary": "//*[@id=\"menu-item-9990\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.quality_assurance": {
+    "type": "link",
+    "label": "Quality Assurance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Quality Assurance\"]",
+      "secondary": "//*[@id=\"menu-item-8518\"]/div[1]/div[3]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.performance_testing": {
+    "type": "link",
+    "label": "Performance Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Performance Testing\"]",
+      "secondary": "//*[@id=\"menu-item-9844\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.accessibility_testing": {
+    "type": "link",
+    "label": "Accessibility Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Accessibility Testing\"]",
+      "secondary": "//*[@id=\"menu-item-9310\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.usability_testing": {
+    "type": "link",
+    "label": "Usability Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Usability Testing\"]",
+      "secondary": "//*[@id=\"menu-item-10206\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.automation_testing": {
+    "type": "link",
+    "label": "Automation Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Automation Testing\"]",
+      "secondary": "//*[@id=\"menu-item-10204\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.security_testing": {
+    "type": "link",
+    "label": "Security Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Security Testing\"]",
+      "secondary": "//*[@id=\"menu-item-10301\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.mobile_testing": {
+    "type": "link",
+    "label": "Mobile Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Mobile Testing\"]",
+      "secondary": "//*[@id=\"menu-item-9307\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.functional_testing": {
+    "type": "link",
+    "label": "Functional Testing",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Functional Testing\"]",
+      "secondary": "//*[@id=\"menu-item-9843\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.internationalization": {
+    "type": "link",
+    "label": "Internationalization",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Internationalization\"]",
+      "secondary": "//*[@id=\"menu-item-10207\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.software_development": {
+    "type": "link",
+    "label": "Software Development",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Software Development\"]",
+      "secondary": "//*[@id=\"menu-item-8518\"]/div[1]/div[4]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.cloud_architecture_and_design": {
+    "type": "link",
+    "label": "Cloud Architecture and Design",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud Architecture and Design\"]",
+      "secondary": "//*[@id=\"menu-item-9991\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.cloud_security_services": {
+    "type": "link",
+    "label": "Cloud Security Services",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud Security Services\"]",
+      "secondary": "//*[@id=\"menu-item-10938\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.cloud_migration_services": {
+    "type": "link",
+    "label": "Cloud Migration Services",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud Migration Services\"]",
+      "secondary": "//*[@id=\"menu-item-10935\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.mobile_app_development": {
+    "type": "link",
+    "label": "Mobile App Development",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Mobile App Development\"]",
+      "secondary": "//*[@id=\"menu-item-10253\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.web_development": {
+    "type": "link",
+    "label": "Web Development",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Web Development\"]",
+      "secondary": "//*[@id=\"menu-item-10555\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.ott_platform_development": {
+    "type": "link",
+    "label": "OTT Platform Development",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"OTT Platform Development\"]",
+      "secondary": "//*[@id=\"menu-item-10265\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.accessibility_remediation": {
+    "type": "link",
+    "label": "Accessibility Remediation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Accessibility Remediation\"]",
+      "secondary": "//*[@id=\"menu-item-10577\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.enterprise_application_development": {
+    "type": "link",
+    "label": "Enterprise Application Development",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Enterprise Application Development\"]",
+      "secondary": "//*[@id=\"menu-item-8955\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.data_engineering_services": {
+    "type": "link",
+    "label": "Data Engineering Services",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Data Engineering Services\"]",
+      "secondary": "//*[@id=\"menu-item-10224\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.industries": {
+    "type": "link",
+    "label": "Industries",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Industries\"]",
+      "secondary": "//*[@id=\"menu-item-8640\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.knowledge_center": {
+    "type": "link",
+    "label": "Knowledge Center",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Knowledge Center\"]",
+      "secondary": "//*[@id=\"menu-item-10833\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.get_a_quote": {
+    "type": "link",
+    "label": "Get a Quote",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Get a Quote\"]",
+      "secondary": "//*[@id=\"menu-item-10904\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.apply_now": {
+    "type": "link",
+    "label": "Apply Now",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Apply Now\"]",
+      "secondary": "//*[@id=\"menu-item-9726\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_header.link.contact_us": {
+    "type": "link",
+    "label": "Contact Us",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Contact Us\"]",
+      "secondary": ".aheto-btn.aheto-btn--primary",
+      "tertiary": "//*[@id=\"masthead\"]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.talk_to_our_expert": {
+    "type": "link",
+    "label": "Talk to our expert",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Talk to our expert\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[2]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.read_more": {
+    "type": "link",
+    "label": "Read more",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read more\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.read_more_2": {
+    "type": "link",
+    "label": "Read more",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read more\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[2]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.read_more_3": {
+    "type": "link",
+    "label": "Read more",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read more\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[3]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.read_more_4": {
+    "type": "link",
+    "label": "Read more",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read more\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.read_more_5": {
+    "type": "link",
+    "label": "Read more",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read more\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[5]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.schedule_your_consultation": {
+    "type": "link",
+    "label": "Schedule Your Consultation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Schedule Your Consultation\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[2]/section[7]/div[1]/div[1]/div[1]/div[3]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.linkedin": {
+    "type": "link",
+    "label": "Linkedin",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Linkedin\"]",
+      "secondary": ".elementor-icon.elementor-social-icon",
+      "tertiary": "/html[1]/body[1]/div[2]/section[11]/div[1]/div[1]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.linkedin_2": {
+    "type": "link",
+    "label": "Linkedin",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Linkedin\"]",
+      "secondary": ".elementor-icon.elementor-social-icon",
+      "tertiary": "/html[1]/body[1]/div[2]/section[11]/div[1]/div[2]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.linkedin_3": {
+    "type": "link",
+    "label": "Linkedin",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Linkedin\"]",
+      "secondary": ".elementor-icon.elementor-social-icon",
+      "tertiary": "/html[1]/body[1]/div[2]/section[11]/div[1]/div[3]/div[1]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/button[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h4[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "home.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a324847b35ab\"]/button[2]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.know_more": {
+    "type": "link",
+    "label": "Know More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Know More\"]",
+      "secondary": "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/p[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.cloud_solutions": {
+    "type": "link",
+    "label": "Cloud Solutions",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud Solutions\"]",
+      "secondary": "//*[@id=\"menu-item-10396\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.quality_assurance": {
+    "type": "link",
+    "label": "Quality Assurance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Quality Assurance\"]",
+      "secondary": "//*[@id=\"menu-item-10461\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.software_development": {
+    "type": "link",
+    "label": "Software Development",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Software Development\"]",
+      "secondary": "//*[@id=\"menu-item-10454\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.contact_us": {
+    "type": "link",
+    "label": "Contact Us",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Contact Us\"]",
+      "secondary": "//*[@id=\"menu-item-8346\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.blog": {
+    "type": "link",
+    "label": "Blog",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Blog\"]",
+      "secondary": "//*[@id=\"menu-item-10824\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.apply_now": {
+    "type": "link",
+    "label": "Apply Now",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Apply Now\"]",
+      "secondary": "//*[@id=\"menu-item-9725\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.get_a_quote": {
+    "type": "link",
+    "label": "Get a Quote",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Get a Quote\"]",
+      "secondary": "//*[@id=\"menu-item-8452\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.privacy_policy": {
+    "type": "link",
+    "label": "Privacy Policy",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Privacy Policy\"]",
+      "secondary": "//*[@id=\"menu-item-9880\"]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.tab.usa_headquarter": {
+    "type": "tab",
+    "label": "USA Headquarter",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"USA Headquarter\"]",
+      "secondary": "#elementor-tab-title-2051",
+      "tertiary": "//*[@id=\"elementor-tab-title-2051\"]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.tab.usa_office": {
+    "type": "tab",
+    "label": "USA Office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"USA Office\"]",
+      "secondary": "#elementor-tab-title-2052",
+      "tertiary": "//*[@id=\"elementor-tab-title-2052\"]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.tab.noida_office": {
+    "type": "tab",
+    "label": "Noida Office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"Noida Office\"]",
+      "secondary": "#elementor-tab-title-2053",
+      "tertiary": "//*[@id=\"elementor-tab-title-2053\"]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.tab.delhi_office": {
+    "type": "tab",
+    "label": "Delhi Office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"Delhi Office\"]",
+      "secondary": "#elementor-tab-title-2054",
+      "tertiary": "//*[@id=\"elementor-tab-title-2054\"]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.tab.canada_office": {
+    "type": "tab",
+    "label": "Canada Office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"Canada Office\"]",
+      "secondary": "#elementor-tab-title-2055",
+      "tertiary": "//*[@id=\"elementor-tab-title-2055\"]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.enquiriesrtctekcom": {
+    "type": "link",
+    "label": "enquiries@rtctek.com",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"enquiries@rtctek.com\"]",
+      "secondary": "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[3]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.linkedin": {
+    "type": "link",
+    "label": "Linkedin",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Linkedin\"]",
+      "secondary": ".elementor-icon.elementor-social-icon",
+      "tertiary": "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.instagram": {
+    "type": "link",
+    "label": "Instagram",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Instagram\"]",
+      "secondary": ".elementor-icon.elementor-social-icon",
+      "tertiary": "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[2]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.facebook": {
+    "type": "link",
+    "label": "Facebook",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Facebook\"]",
+      "secondary": ".elementor-icon.elementor-social-icon",
+      "tertiary": "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[3]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "global_footer.link.twitter": {
+    "type": "link",
+    "label": "Twitter",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Twitter\"]",
+      "secondary": ".elementor-icon.elementor-social-icon.elementor-social-icon-twitter",
+      "tertiary": "/html[1]/body[1]/footer[1]/div[1]/div[1]/section[1]/div[1]/div[4]/div[1]/div[4]/div[1]/div[1]/span[4]/a[1]"
+    },
+    "url": "https://rtctek.com/"
+  },
+  "about_us.link.contact_us": {
+    "type": "link",
+    "label": "Contact Us",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Contact Us\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[9]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/button[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a322fe1b9dad\"]/button[2]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.find_out_more": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[13]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.find_out_more_2": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[13]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.find_out_more_3": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[13]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "about_us.link.speak_to_our_expert": {
+    "type": "link",
+    "label": "Speak to our expert!",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Speak to our expert!\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-md",
+      "tertiary": "/html[1]/body[1]/div[3]/section[14]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/about-us/"
+  },
+  "services.link.find_out_more": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[4]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.find_out_more_2": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[4]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.find_out_more_3": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[4]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/button[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "services.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a32416422a4d\"]/button[2]"
+    },
+    "url": "https://rtctek.com/services/"
+  },
+  "quality_assurance.button.brand_assurance": {
+    "type": "button",
+    "label": "Brand Assurance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Brand Assurance\"]",
+      "secondary": ".elementor-button.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/button[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248be51c4d\"]/button[2]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "quality_assurance.link.speak_to_our_expert": {
+    "type": "link",
+    "label": "Speak to our expert!",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Speak to our expert!\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-md",
+      "tertiary": "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/quality-assurance/"
+  },
+  "devops_solutions.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/button[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3245568e34c\"]/button[2]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "devops_solutions.link.speak_to_our_expert": {
+    "type": "link",
+    "label": "Speak to our expert!",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Speak to our expert!\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-md",
+      "tertiary": "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/devops-solutions/"
+  },
+  "software_development.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/button[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3222b128cae\"]/button[2]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "software_development.link.speak_to_our_expert": {
+    "type": "link",
+    "label": "Speak to our expert!",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Speak to our expert!\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-md",
+      "tertiary": "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/software-development/"
+  },
+  "cloud_solutions.button.previous": {
+    "type": "button",
+    "label": "Previous",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Previous\"]",
+      "secondary": ".slick-prev.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/button[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[1]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[2]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[3]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"post-12669\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.minesh_upadhyaya": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12669\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"post-12659\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12659\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"post-12653\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12653\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_2": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"post-12643\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12643\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_2": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"post-12644\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12644\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_2": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"post-12647\"]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"post-12647\"]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.how_edtech_leaders_are_redeploying_capital_from_legacy_maintenance_to_ai_innovation_2": {
+    "type": "link",
+    "label": "How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"How EdTech Leaders Are Redeploying Capital From Legacy Maintenance To AI Innovation\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.minesh_upadhyaya_2": {
+    "type": "link",
+    "label": "Minesh Upadhyaya",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Minesh Upadhyaya\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[10]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.selfhealing_test_automation_reducing_maintenance_with_ai_2": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance With AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance With AI\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[11]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis_2": {
+    "type": "link",
+    "label": "AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps In Quality Assurance: Automated Monitoring And Faster Root Cause Analysis\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_10": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[12]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance_3": {
+    "type": "link",
+    "label": "Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing For Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_11": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[13]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks_3": {
+    "type": "link",
+    "label": "Building For Everyone: Accessibility Engineering For Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building For Everyone: Accessibility Engineering For Global Compliance Frameworks\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_12": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[14]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.cloudnative_automation_for_microservices_at_massive_scale_3": {
+    "type": "link",
+    "label": "Cloud-Native Automation For Microservices At Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation For Microservices At Massive Scale\"]",
+      "secondary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/h3[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.content_team_13": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": ".url.fn.n",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/div[1]/div[1]/div[15]/div[1]/div[1]/article[1]/div[2]/div[1]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.button.next": {
+    "type": "button",
+    "label": "Next",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Next\"]",
+      "secondary": ".slick-next.slick-arrow",
+      "tertiary": "//*[@id=\"lae-posts-carousel-6a3248c67ef8c\"]/button[2]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "cloud_solutions.link.speak_to_our_expert": {
+    "type": "link",
+    "label": "Speak to our expert!",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Speak to our expert!\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-md",
+      "tertiary": "/html[1]/body[1]/div[3]/section[8]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/services/cloud-solutions/"
+  },
+  "contact_us.textbox.name": {
+    "type": "input",
+    "label": "Name",
+    "placeholder": "Name",
+    "selectors": {
+      "primary": "role=textbox[name=\"Name\"]",
+      "secondary": "#form-field-name",
+      "tertiary": "//*[@id=\"form-field-name\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.textbox.email": {
+    "type": "input",
+    "label": "Email",
+    "placeholder": "Email",
+    "selectors": {
+      "primary": "role=textbox[name=\"Email\"]",
+      "secondary": "#form-field-email",
+      "tertiary": "//*[@id=\"form-field-email\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.textbox.message": {
+    "type": "input",
+    "label": "Message",
+    "placeholder": "Message",
+    "selectors": {
+      "primary": "role=textbox[name=\"Message\"]",
+      "secondary": "#form-field-message",
+      "tertiary": "//*[@id=\"form-field-message\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.button.send": {
+    "type": "button",
+    "label": "Send",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Send\"]",
+      "secondary": ".elementor-button.elementor-size-md",
+      "tertiary": "/html[1]/body[1]/div[3]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/div[4]/button[1]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.tab.us_headquarter": {
+    "type": "tab",
+    "label": "US Headquarter",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"US Headquarter\"]",
+      "secondary": "#elementor-tab-title-4031",
+      "tertiary": "//*[@id=\"elementor-tab-title-4031\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.tab.india_office": {
+    "type": "tab",
+    "label": "India Office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"India Office\"]",
+      "secondary": "#elementor-tab-title-4032",
+      "tertiary": "//*[@id=\"elementor-tab-title-4032\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.tab.registered_office": {
+    "type": "tab",
+    "label": "Registered office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"Registered office\"]",
+      "secondary": "#elementor-tab-title-4033",
+      "tertiary": "//*[@id=\"elementor-tab-title-4033\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.tab.canada_office": {
+    "type": "tab",
+    "label": "Canada Office",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=tab[name=\"Canada Office\"]",
+      "secondary": "#elementor-tab-title-4034",
+      "tertiary": "//*[@id=\"elementor-tab-title-4034\"]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.link.infortctekcom": {
+    "type": "link",
+    "label": "info@rtctek.com",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"info@rtctek.com\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.link.find_us_on_map": {
+    "type": "link",
+    "label": "Find us on map",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find us on map\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[3]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.link.find_out_more": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[5]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.link.find_out_more_2": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[5]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "contact_us.link.find_out_more_3": {
+    "type": "link",
+    "label": "Find Out More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Find Out More\"]",
+      "secondary": ".aheto-link.aheto-btn--primary.aheto-btn--no-underline",
+      "tertiary": "/html[1]/body[1]/div[3]/section[5]/div[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/contact-us/"
+  },
+  "get_a_quote.link.infortctekcom": {
+    "type": "link",
+    "label": "info@rtctek.com",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"info@rtctek.com\"]",
+      "secondary": ".aheto-contact__link",
+      "tertiary": "/html[1]/body[1]/div[3]/section[1]/div[2]/div[1]/div[1]/div[6]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/a[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.link.linkedin": {
+    "type": "link",
+    "label": "Linkedin",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Linkedin\"]",
+      "secondary": ".aheto-socials__link",
+      "tertiary": "/html[1]/body[1]/div[3]/section[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.link.instagram": {
+    "type": "link",
+    "label": "Instagram",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Instagram\"]",
+      "secondary": ".aheto-socials__link",
+      "tertiary": "/html[1]/body[1]/div[3]/section[1]/div[2]/div[1]/div[1]/div[7]/div[1]/div[1]/div[1]/a[2]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.textbox.your_name": {
+    "type": "input",
+    "label": "Your name",
+    "placeholder": "Your name",
+    "selectors": {
+      "primary": "role=textbox[name=\"Your name\"]",
+      "secondary": "[name=\"text-787\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[1]/input[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.textbox.organization_name": {
+    "type": "input",
+    "label": "Organization name",
+    "placeholder": "Organization name",
+    "selectors": {
+      "primary": "role=textbox[name=\"Organization name\"]",
+      "secondary": "[name=\"affiliation\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[2]/input[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.textbox.email_address": {
+    "type": "input",
+    "label": "Email address*",
+    "placeholder": "Email address*",
+    "selectors": {
+      "primary": "role=textbox[name=\"Email address*\"]",
+      "secondary": "[name=\"email-693\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[3]/input[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.textbox.contact_number": {
+    "type": "input",
+    "label": "Contact number*",
+    "placeholder": "Contact number*",
+    "selectors": {
+      "primary": "role=textbox[name=\"Contact number*\"]",
+      "secondary": "[name=\"number\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[4]/input[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.combobox.performance_engineering_security_engineering_devops_services_cloud_migration_cloud_strategy_and_consulting_infrastructure_security_performance_testing_security_testing_accessibility_testing_usability_testing_automation_testing_mobile_testing_functional_testing_globalization_and_localization_testing_mobile_app_development_web_development_ott_platform_development_accessibility_remediations_development_audits_data_science_and_mining_content_management_salesforce_development_cloud_and_devops": {
+    "type": "select",
+    "label": "Performance engineering Security engineering DevOps services Cloud migration Cloud strategy and consulting Infrastructure security Performance testing Security testing Accessibility testing Usability testing Automation testing Mobile testing Functional testing Globalization and localization testing Mobile app development Web development OTT platform development Accessibility remediations Development audits Data Science and mining Content management Salesforce development Cloud and DevOps",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=combobox[name=\"Performance engineering Security engineering DevOps services Cloud migration Cloud strategy and consulting Infrastructure security Performance testing Security testing Accessibility testing Usability testing Automation testing Mobile testing Functional testing Globalization and localization testing Mobile app development Web development OTT platform development Accessibility remediations Development audits Data Science and mining Content management Salesforce development Cloud and DevOps\"]",
+      "secondary": "[name=\"Select\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[5]/select[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.textbox.location": {
+    "type": "input",
+    "label": "Location",
+    "placeholder": "Location",
+    "selectors": {
+      "primary": "role=textbox[name=\"Location\"]",
+      "secondary": "[name=\"text-339\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/span[6]/input[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.textbox.describe_your_need": {
+    "type": "input",
+    "label": "Describe your need",
+    "placeholder": "Describe your need",
+    "selectors": {
+      "primary": "role=textbox[name=\"Describe your need\"]",
+      "secondary": "[name=\"textarea-62\"]",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/div[1]/span[1]/textarea[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "get_a_quote.button.get_a_quote": {
+    "type": "button",
+    "label": "Get a quote",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Get a quote\"]",
+      "secondary": ".wpcf7-form-control.wpcf7-submit.has-spinner",
+      "tertiary": "//*[@id=\"wpcf7-f1172-p8408-o1\"]/form[1]/p[1]/div[2]/input[1]"
+    },
+    "url": "https://rtctek.com/get-a-quote/"
+  },
+  "privacy_policy.link.round_the_clock_technologies_innovating_for_digital_success_rtctekcom": {
+    "type": "link",
+    "label": "Round The Clock Technologies \u2013 Innovating for Digital Success (rtctek.com)",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Round The Clock Technologies \u2013 Innovating for Digital Success (rtctek.com)\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[2]/div[1]/div[1]/div[1]/div[2]/div[1]/p[3]/span[1]/a[1]"
+    },
+    "url": "https://rtctek.com/privacy-policy/"
+  },
+  "blogs.link.selfhealing_test_automation_reducing_maintenance_with_ai": {
+    "type": "link",
+    "label": "Self-Healing Test Automation: Reducing Maintenance with AI",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Self-Healing Test Automation: Reducing Maintenance with AI\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.may_1_2026": {
+    "type": "link",
+    "label": "May 1, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"May 1, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.aiops_in_quality_assurance_automated_monitoring_and_faster_root_cause_analysis": {
+    "type": "link",
+    "label": "AIOps in Quality Assurance: Automated Monitoring and Faster Root Cause Analysis",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"AIOps in Quality Assurance: Automated Monitoring and Faster Root Cause Analysis\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_2": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.may_1_2026_2": {
+    "type": "link",
+    "label": "May 1, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"May 1, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_2": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[2]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.preparing_for_outcomebased_accessibility_metrics_the_future_beyond_passfail_compliance": {
+    "type": "link",
+    "label": "Preparing for Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Preparing for Outcome-Based Accessibility Metrics: The Future Beyond Pass/Fail Compliance\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_3": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_29_2026": {
+    "type": "link",
+    "label": "April 29, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 29, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_3": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[3]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.building_for_everyone_accessibility_engineering_for_global_compliance_frameworks": {
+    "type": "link",
+    "label": "Building for Everyone: Accessibility Engineering for Global Compliance Frameworks",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Building for Everyone: Accessibility Engineering for Global Compliance Frameworks\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_4": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_29_2026_2": {
+    "type": "link",
+    "label": "April 29, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 29, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_4": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[4]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.cloudnative_automation_for_microservices_at_massive_scale": {
+    "type": "link",
+    "label": "Cloud-Native Automation for Microservices at Massive Scale",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cloud-Native Automation for Microservices at Massive Scale\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_5": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_28_2026": {
+    "type": "link",
+    "label": "April 28, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 28, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_5": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[5]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.distributed_query_engines_trino_starburst_dremio_powering_hybrid_cloud_analytics": {
+    "type": "link",
+    "label": "Distributed Query Engines (Trino, Starburst, Dremio): Powering Hybrid Cloud Analytics",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Distributed Query Engines (Trino, Starburst, Dremio): Powering Hybrid Cloud Analytics\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_6": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_23_2026": {
+    "type": "link",
+    "label": "April 23, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 23, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_6": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[6]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.crosscloud_data_portability_designing_vendorneutral_pipelines_for_aws_azure_gcp": {
+    "type": "link",
+    "label": "Cross-Cloud Data Portability: Designing Vendor-Neutral Pipelines for AWS, Azure & GCP",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Cross-Cloud Data Portability: Designing Vendor-Neutral Pipelines for AWS, Azure & GCP\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_7": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_22_2026": {
+    "type": "link",
+    "label": "April 22, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 22, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_7": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[7]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.advanced_encryption_tokenization_cryptoshredding_for_sensitive_data": {
+    "type": "link",
+    "label": "Advanced Encryption, Tokenization & Crypto-Shredding for Sensitive Data",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Advanced Encryption, Tokenization & Crypto-Shredding for Sensitive Data\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_8": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_16_2026": {
+    "type": "link",
+    "label": "April 16, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 16, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_8": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[8]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.llmdriven_accessibility_audits_the_future_of_automated_ui_compliance": {
+    "type": "link",
+    "label": "LLM-Driven Accessibility Audits: The Future of Automated UI Compliance",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"LLM-Driven Accessibility Audits: The Future of Automated UI Compliance\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[1]/div[1]/h1[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.content_team_9": {
+    "type": "link",
+    "label": "Content Team",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Content Team\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.april_14_2026": {
+    "type": "link",
+    "label": "April 14, 2026",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"April 14, 2026\"]",
+      "secondary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[2]/div[1]/ul[1]/li[2]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.link.read_more_9": {
+    "type": "link",
+    "label": "Read More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=link[name=\"Read More\"]",
+      "secondary": ".elementor-button.elementor-button-link.elementor-size-sm",
+      "tertiary": "/html[1]/body[1]/div[3]/section[3]/div[1]/div[1]/div[1]/div[1]/div[1]/div[1]/div[9]/section[1]/div[1]/div[1]/div[1]/section[1]/div[1]/div[1]/div[1]/div[4]/div[1]/div[1]/a[1]"
+    },
+    "url": "https://rtctek.com/blog/"
+  },
+  "blogs.button.load_more": {
+    "type": "button",
+    "label": "Load More",
+    "placeholder": "",
+    "selectors": {
+      "primary": "role=button[name=\"Load More\"]",
+      "secondary": "#load-more-btn",
+      "tertiary": "//*[@id=\"load-more-btn\"]"
+    },
+    "url": "https://rtctek.com/blog/"
+  }
+}
